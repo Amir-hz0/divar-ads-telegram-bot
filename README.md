@@ -22,7 +22,7 @@
 pip install python-telegram-bot==20.3 playwright
 ```
 
-- نصب مرورگر Playwright:
+- نصب Playwright:
 
 ```bash
 playwright install
